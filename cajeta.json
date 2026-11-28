@@ -17,7 +17,7 @@
 
     "details": {
         "name":               "dev.cajeta.xgboost",
-        "version":            "0.7.0",
+        "version":            "0.7.1",
         "description":        "cajeta-xgboost — bit-exact-to-NVIDIA GBDT training and prediction",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -90,7 +90,7 @@
         // CAJETA_ERROR_CAPTURED_BORROW_PARAM naming it. 0.3.0 takes the predicate
         // owned.
         "dev-dependencies": {
-            "dev.cajeta.unit": "0.3.6"
+            "dev.cajeta.unit": "0.3.7"
         },
 
         "repositories": [
